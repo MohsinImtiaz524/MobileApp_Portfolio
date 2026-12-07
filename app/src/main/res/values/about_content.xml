@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- About-only content; other portfolio panels keep their existing sources. -->
+    <string name="about_introduction_heading">Personal introduction</string>
+    <string name="about_experience_heading">Professional experience</string>
+    <string name="about_interests_heading">Areas of interest</string>
+    <string name="about_languages_heading">Languages</string>
+    <string name="about_responsibilities_heading">Responsibilities</string>
+    <string name="about_internship_responsibilities_heading">Key responsibilities</string>
+
+    <string name="about_orbit_title">Orbit OS — SaaS Product Development</string>
+    <string name="about_orbit_role">Full-Stack Developer &amp; Product Developer</string>
+    <string name="about_orbit_summary">Developing and maintaining Orbit OS, a comprehensive retail and business management platform that has been operational for six months and serves five clients in Faisalabad.</string>
+    <string name="about_orbit_operation">6 months operational</string>
+    <string name="about_orbit_clients">5 clients in Faisalabad</string>
+    <string-array name="about_orbit_responsibilities">
+        <item>Full-stack application development.</item>
+        <item>Business requirement analysis.</item>
+        <item>Client management and technical support.</item>
+        <item>System maintenance and feature development.</item>
+        <item>SaaS product development.</item>
+    </string-array>
+
+    <string name="about_devforge_title">DevForge — MERN Stack Internship</string>
+    <string name="about_devforge_duration">2 Months | June–August</string>
+    <string name="about_devforge_summary">Completed a MERN Stack development internship at DevForge, gaining practical experience in full-stack web development and client-based software development.\n\nDuring the internship, developed a complete Rashid Dental Clinic Management System, focusing on digitizing clinic operations and simplifying patient and appointment management.</string>
+    <string-array name="about_devforge_responsibilities">
+        <item>Frontend and backend development.</item>
+        <item>REST API development and integration.</item>
+        <item>Database management.</item>
+        <item>Patient and appointment management modules.</item>
+        <item>Application testing and debugging.</item>
+        <item>Client requirement implementation.</item>
+    </string-array>
+
+    <string name="about_university_title">The University of Faisalabad</string>
+    <string name="about_university_degree">@string/about_education_degree</string>
+    <string name="about_university_period">2023–2027</string>
+    <string name="about_college_title">Aspire College, Tandlianwala</string>
+    <string name="about_school_title">DPS, Tandlianwala</string>
+
+    <!-- These interests repeat the established focus of the current introduction. -->
+    <string-array name="about_interests">
+        <item>Full-stack development</item>
+        <item>SaaS product development</item>
+        <item>Business management systems</item>
+        <item>AI automation</item>
+    </string-array>
+    <string-array name="about_languages">
+        <item>English</item>
+        <item>Urdu</item>
+    </string-array>
+    <string name="about_responsibility_item">• %1$s</string>
+</resources>

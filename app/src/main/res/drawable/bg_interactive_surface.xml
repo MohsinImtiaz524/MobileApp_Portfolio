@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/color_ripple_primary">
+    <item>
+        <selector>
+            <item android:state_selected="true" android:drawable="@color/color_primary_muted" />
+            <item android:state_focused="true" android:drawable="@color/color_primary_muted" />
+            <item android:state_hovered="true" android:drawable="@color/color_primary_muted" />
+            <item android:drawable="@android:color/transparent" />
+        </selector>
+    </item>
+</ripple>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="link_github_profile" translatable="false">https://github.com/MohsinImtiaz524</string>
+    <!-- Add the confirmed LinkedIn profile URL when supplied. -->
+    <string name="link_linkedin_profile" translatable="false"></string>
+    <string name="link_whatsapp" translatable="false">https://wa.me/923196820578</string>
+</resources>

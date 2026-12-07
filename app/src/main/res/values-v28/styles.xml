@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextAppearance.Portfolio.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/color_text_secondary</item>
+        <item name="android:lineHeight">23sp</item>
+    </style>
+    <style name="TextAppearance.Portfolio.BodyStrong" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="android:lineHeight">22sp</item>
+    </style>
+    <style name="TextAppearance.Portfolio.Supporting" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/color_text_secondary</item>
+        <item name="android:lineHeight">19sp</item>
+    </style>
+</resources>

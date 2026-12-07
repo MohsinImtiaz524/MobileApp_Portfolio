@@ -1,0 +1,216 @@
+{
+  "projects": [
+    {
+      "name": "Orbit OS",
+      "category": "SaaS Platform | Retail Management System",
+      "overview": "A comprehensive business management platform designed to manage retail and restaurant operations through a centralized system. Orbit OS focuses on simplifying business workflows, managing multiple businesses and branches, and integrating business intelligence into daily operations.",
+      "features": [
+        "Retail management",
+        "Restaurant management",
+        "Inventory management",
+        "Order processing",
+        "Multi-business and multi-branch management",
+        "Centralized business operations",
+        "AI-powered business assistance where implemented"
+      ],
+      "technologies": [],
+      "engagement": "Client-Based Project",
+      "featured": true
+    },
+    {
+      "name": "ZYRUS AI",
+      "category": "AI-Powered SaaS | Business Automation",
+      "overview": "An AI-powered business automation platform designed to provide intelligent calling services and automated customer assistance for multiple businesses. The platform combines business-specific knowledge retrieval, conversational AI and operational automation.",
+      "features": [
+        "Automated calling services",
+        "Multi-tenant business management",
+        "Business-specific AI assistants",
+        "Retrieval-Augmented Generation (RAG)",
+        "Business knowledge management",
+        "Appointment scheduling",
+        "Customer query handling",
+        "Voice-based AI interactions"
+      ],
+      "technologies": [
+        "FastAPI",
+        "PostgreSQL",
+        "Pinecone",
+        "RAG",
+        "Groq",
+        "LLM Integration",
+        "Twilio"
+      ],
+      "engagement": "",
+      "featured": true
+    },
+    {
+      "name": "E-Commerce Website",
+      "category": "Full-Stack Web Application | E-Commerce",
+      "overview": "A full-stack e-commerce website developed for a client to provide an online shopping experience and streamline product and order management.",
+      "features": [
+        "Product catalog",
+        "Product management",
+        "Shopping cart",
+        "Order management",
+        "Customer-facing interface",
+        "Responsive design"
+      ],
+      "technologies": [],
+      "engagement": "Client-Based Project",
+      "featured": false
+    },
+    {
+      "name": "Hospital Management System",
+      "category": "Healthcare Management | Full-Stack Application",
+      "overview": "A LAN-based hospital management system designed to digitize hospital operations and manage healthcare records within a local network, allowing the system to operate without continuous internet access.",
+      "features": [
+        "Patient management",
+        "Healthcare record management",
+        "Hospital administration",
+        "Local network accessibility",
+        "Offline operation through a LAN",
+        "Centralized hospital information"
+      ],
+      "technologies": [],
+      "engagement": "Client-Based Project",
+      "featured": false
+    },
+    {
+      "name": "Dental Clinic Management System",
+      "category": "Healthcare Management | Full-Stack Application",
+      "overview": "A full-stack dental clinic management application developed for a client to simplify patient management, appointment scheduling and daily clinic operations.",
+      "features": [
+        "Patient registration",
+        "Appointment management",
+        "Patient records",
+        "Clinic administration",
+        "Digital record management"
+      ],
+      "technologies": [],
+      "engagement": "Client-Based Project",
+      "featured": false
+    }
+  ],
+  "skills": [
+    {
+      "name": "HTML5",
+      "category": "Frontend",
+      "description": "Semantic markup for accessible web application interfaces."
+    },
+    {
+      "name": "CSS3",
+      "category": "Frontend",
+      "description": "Responsive layouts and styling for web applications."
+    },
+    {
+      "name": "JavaScript",
+      "category": "Frontend",
+      "description": "Interactive interfaces and application logic across the web stack."
+    },
+    {
+      "name": "TypeScript",
+      "category": "Frontend",
+      "description": "Typed JavaScript for maintainable full-stack applications."
+    },
+    {
+      "name": "React.js",
+      "category": "Frontend",
+      "description": "Component-based interfaces for business applications and SaaS platforms."
+    },
+    {
+      "name": "Next.js",
+      "category": "Frontend",
+      "description": "React application framework for modern full-stack web experiences."
+    },
+    {
+      "name": "Tailwind CSS",
+      "category": "Frontend",
+      "description": "Utility-based styling for responsive interfaces."
+    },
+    {
+      "name": "Node.js",
+      "category": "Backend",
+      "description": "JavaScript runtime for server-side applications and APIs."
+    },
+    {
+      "name": "Express.js",
+      "category": "Backend",
+      "description": "Node.js framework for API routes and business workflows."
+    },
+    {
+      "name": "REST APIs",
+      "category": "Backend",
+      "description": "HTTP interfaces connecting frontend applications with backend services."
+    },
+    {
+      "name": "FastAPI",
+      "category": "Backend",
+      "description": "Python API framework used in the ZYRUS AI technology stack."
+    },
+    {
+      "name": "MongoDB",
+      "category": "Databases",
+      "description": "Document database for flexible application data."
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Databases",
+      "description": "Relational database for structured business data, including ZYRUS AI."
+    },
+    {
+      "name": "SQLite",
+      "category": "Databases",
+      "description": "Embedded relational database for local application storage."
+    },
+    {
+      "name": "Prisma ORM",
+      "category": "Databases",
+      "description": "Typed database access and schema management for full-stack applications."
+    },
+    {
+      "name": "Retrieval-Augmented Generation (RAG)",
+      "category": "AI and Automation",
+      "description": "Retrieves business knowledge to inform AI responses in ZYRUS AI."
+    },
+    {
+      "name": "Pinecone Vector Database",
+      "category": "AI and Automation",
+      "description": "Vector storage and similarity search for business knowledge retrieval."
+    },
+    {
+      "name": "LLM Integration",
+      "category": "AI and Automation",
+      "description": "Connects language models to business-specific application workflows."
+    },
+    {
+      "name": "AI Agent Integration",
+      "category": "AI and Automation",
+      "description": "Connects AI assistants with application tools and business tasks."
+    },
+    {
+      "name": "Voice Automation",
+      "category": "AI and Automation",
+      "description": "Supports voice interactions and automated customer assistance in ZYRUS AI."
+    },
+    {
+      "name": "Git",
+      "category": "Development Tools",
+      "description": "Version control for tracking and maintaining application changes."
+    },
+    {
+      "name": "GitHub",
+      "category": "Development Tools",
+      "description": "Repository hosting and collaboration for software projects."
+    },
+    {
+      "name": "Postman",
+      "category": "Development Tools",
+      "description": "API request testing and endpoint inspection."
+    },
+    {
+      "name": "VS Code",
+      "category": "Development Tools",
+      "description": "Code editing and debugging for full-stack development."
+    }
+  ]
+}

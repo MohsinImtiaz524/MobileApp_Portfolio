@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_background">#101714</color>
+    <color name="color_surface">#1B2520</color>
+    <color name="color_surface_elevated">#25372C</color>
+    <color name="color_primary">#86C89A</color>
+    <color name="color_primary_variant">#86C89A</color>
+    <color name="color_primary_muted">#25372C</color>
+    <color name="color_primary_pressed">#71B586</color>
+    <color name="color_text_primary">#F1F5EC</color>
+    <color name="color_text_secondary">#A0B1A5</color>
+    <color name="color_text_muted">#A0B1A5</color>
+    <color name="color_outline">#2C3931</color>
+    <color name="color_outline_subtle">#2C3931</color>
+    <color name="color_success">#22C55E</color>
+    <color name="color_success_muted">#10331F</color>
+    <color name="color_warning">#E5B76B</color>
+    <color name="color_error">#EF4444</color>
+    <color name="color_on_primary">#101714</color>
+    <color name="color_scrim">#99101714</color>
+    <color name="color_ripple_light">#2686C89A</color>
+    <color name="color_ripple_primary">#3386C89A</color>
+    <color name="color_timeline_rail">#2C3931</color>
+    <color name="color_secondary_border">#425448</color>
+    <color name="color_amber_text">#E5B76B</color>
+    <bool name="light_system_bars">false</bool>
+</resources>
