@@ -49,7 +49,7 @@ public class ProjectListAdapter extends RecyclerView.Adapter<ProjectListAdapter.
             content.setTextAppearance(R.style.TextAppearance_Portfolio_Body);
             StringBuilder text = new StringBuilder(project.getOverview());
             text.append("\n\n").append(itemView.getContext().getString(R.string.project_features_title));
-            for (String feature : project.getHighlights()) text.append("\nâ€¢ ").append(feature);
+            for (String feature : project.getHighlights()) text.append("\n\u2022 ").append(feature);
             text.append("\n\n").append(itemView.getContext().getString(R.string.detail_section_stack)).append("\n");
             text.append(project.getTags().isEmpty() ? itemView.getContext().getString(R.string.project_stack_unconfirmed) : android.text.TextUtils.join(" Â· ", project.getTags()));
             content.setText(text);
